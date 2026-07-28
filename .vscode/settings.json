@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "string": "cpp",
+        "numeric": "cpp",
+        "ostream": "cpp",
+        "iostream": "cpp"
+    }
+}
